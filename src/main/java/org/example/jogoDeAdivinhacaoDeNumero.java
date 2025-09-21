@@ -2,7 +2,7 @@ import java.util.Random;
 import java.util.Scanner;
 
 
-public class JogoDeAdivinhacaoDeNumero {
+public class JogoDeAdivinhacaoNumero {
 
     public static void main(String[] args) {
 
