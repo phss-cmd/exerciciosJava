@@ -1,6 +1,5 @@
 package org.example;
 
-import java.security.KeyStore;
 import java.util.Scanner;
 
 public class JogoDaVelha {
